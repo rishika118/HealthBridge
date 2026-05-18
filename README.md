@@ -14,79 +14,75 @@ The platform combines usability, security, and modern UI design to create a seam
 
 👨‍⚕️ Doctor Module
 
-Doctor registration and login
+- Doctor registration and login
 
-Manage appointment slots
+- Manage appointment slots
 
-View patient queue by priority
+- View patient queue by priority
 
-Add diagnosis and prescriptions
+- Add diagnosis and prescriptions
 
-Maintain medical records
+- Maintain medical records
 
-Send video consultation links
+- Send video consultation links
 
-Access patient history instantly
+- Access patient history instantly
 
 🧑‍💻 Patient Module
 
-Patient registration and login
+- Patient registration and login
 
-Book in-person appointments
+- Book in-person appointments
 
-Request video consultations
+- Request video consultations
 
-View appointment status
+- View appointment status
 
-Access medical history
+- Access medical history
 
-Search previous records
+- Search previous records
 
-View prescriptions and diagnosis
+- View prescriptions and diagnosis
 
 🧠 Smart Features
 
-Triage-based patient prioritization
+- Triage-based patient prioritization
 
-Priority classification (High / Medium / Low)
+- Priority classification (High / Medium / Low)
 
-JWT authentication
+- JWT authentication
 
-Responsive dashboard UI
+- Responsive dashboard UI
 
-Notification support
+- Notification support
 
-Secure API integration
+- Secure API integration
 
 🛠️ Tech Stack
 
-Frontend
+## Frontend
 
-React.js
+- React.js
 
-React Router DOM
+- Axios
 
-Axios
+- Date-fns
 
-Date-fns
+## Backend
 
-React Hot Toast
+- Flask
 
-Backend
+- Flask JWT Extended
 
-Flask
+- SQLAlchemy
 
-Flask JWT Extended
+- Bcrypt
 
-SQLAlchemy
+- REST APIs
 
-Bcrypt
+## Database
 
-REST APIs
-
-Database
-
-PostgreSQL
+- PostgreSQL
 
 🧩 System Architecture
 
@@ -127,27 +123,25 @@ PostgreSQL Database
 
 🔐 Authentication & Security
 
-JWT-based authentication
+- JWT-based authentication
 
-Password hashing using Bcrypt
+- Password hashing using Bcrypt
 
-Protected API routes
+- Protected API routes
 
-Role-based access control
+- Role-based access control
 
 📈 Future Enhancements
 
-AI symptom prediction
+- AI symptom prediction
 
-Online payment integration
+- Online payment integration
 
-Real-time chat system
+- Real-time chat system
 
-Email/SMS notifications
+- Email/SMS notifications
 
-Mobile application support
-
-Multi-hospital integration
+- Multi-hospital integration
 
 🎯 Project Outcome
 
