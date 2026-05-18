@@ -60,7 +60,7 @@ The platform combines usability, security, and modern UI design to create a seam
 
 🛠️ Tech Stack
 
-## Frontend
+### Frontend
 
 - React.js
 
@@ -68,7 +68,7 @@ The platform combines usability, security, and modern UI design to create a seam
 
 - Date-fns
 
-## Backend
+### Backend
 
 - Flask
 
@@ -80,7 +80,7 @@ The platform combines usability, security, and modern UI design to create a seam
 
 - REST APIs
 
-## Database
+### Database
 
 - PostgreSQL
 
